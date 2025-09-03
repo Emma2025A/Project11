@@ -1,0 +1,68 @@
+<html>
+<head>
+<title>CSS Style Capture</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+  .controls {
+    margin-bottom: 20px;
+  }
+  label {
+    display: block;
+    margin: 5px 0;
+  }
+  input {
+    width: 100px;
+    margin-right: 10px;
+  }
+  #box {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    transition: all 0.3s ease;
+  }
+</style>
+</head>
+<body>
+<h2>CSS Style Capture</h2>
+<div class="controls">
+  <label>
+    Margin (px):
+    <input type="number" id="marginInput" value="10">
+  </label>
+  <label>
+    Padding (px):
+    <input type="number" id="paddingInput" value="10">
+  </label>
+  <label>
+    Border (px, solid black):
+    <input type="number" id="borderWidthInput" value="2">
+  </label>
+</div>
+<div id="box"></div>
+<script>
+    alert("Nothing in that past project is true.")
+  const box = document.getElementById('box');
+  const marginInput = document.getElementById('marginInput');
+  const paddingInput = document.getElementById('paddingInput');
+  const borderWidthInput = document.getElementById('borderWidthInput');
+  function updateStyles() {
+    const margin = marginInput.value + 'px';
+    const padding = paddingInput.value + 'px';
+    const borderWidth = borderWidthInput.value + 'px';
+    box.style.margin = margin;
+    box.style.padding = padding;
+    box.style.border = `${borderWidth} solid black`;
+  }
+  marginInput.addEventListener('input', updateStyles);
+  paddingInput.addEventListener('input', updateStyles);
+  borderWidthInput.addEventListener('input', updateStyles);
+  updateStyles();
+</script><br>
+Hope you enjoyed viewing my project.
+<h1>E M M A!!!</h1>
+<hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br><hr><br>
+</body>
+</html>
